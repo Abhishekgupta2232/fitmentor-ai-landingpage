@@ -3,9 +3,9 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <meta name="description" content="FitMentor AI — Real-time browser-based AI gym coach with live pose angle tracking, voice feedback, rep/set counter, and workout history." />
+  <meta name="description" content="FitMentor AI — Real-time browser-based AI gym coach with live pose angle tracking, English & Hindi voice feedback, rep/set counter, and workout history." />
   <meta property="og:title" content="FitMentor AI — Your Real-Time AI Gym Coach" />
-  <meta property="og:description" content="Track reps automatically, analyze joint angles live on camera, and get instant spoken form corrections—no wearables required." />
+  <meta property="og:description" content="Track reps automatically, analyze joint angles live on camera, and get instant spoken form corrections in English or Hindi—no wearables required." />
   <meta property="og:type" content="website" />
   <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>🏋️‍♂️</text></svg>" />
   <title>FitMentor AI — Your Real-Time AI Gym Coach</title>
@@ -43,12 +43,15 @@
   <section class="hero">
     <div class="container hero-grid">
       <div class="hero-content">
-        <div class="badge">AI Computer Vision + Live Voice Feedback</div>
+        <div class="hero-badges">
+          <span class="badge">AI Computer Vision + Live Voice Feedback</span>
+          <span class="badge badge-lang">English &amp; Hindi Coach</span>
+        </div>
         <h1>
           Train Smarter with <span class="accent">FitMentor AI</span>
         </h1>
         <p class="hero-subtitle">
-          Your browser-based real-time AI gym coach. Track reps automatically, analyze joint angles live on camera, and get instant spoken form corrections—no wearables required.
+          Your browser-based real-time AI gym coach. Track reps automatically, analyze joint angles live on camera, and get instant spoken form corrections in <strong>English or Hindi</strong>—no wearables required.
         </p>
         <div class="hero-actions">
           <a href="https://fitmentor-ai-coach.streamlit.app" target="_blank" rel="noopener" class="btn btn-primary">
@@ -70,8 +73,8 @@
           </div>
           <div class="stat-divider"></div>
           <div class="stat">
-            <strong>Live Voice</strong>
-            <span>AI Form Coaching</span>
+            <strong>EN / HI Voice</strong>
+            <span>Bilingual AI Coaching</span>
           </div>
         </div>
       </div>
@@ -111,12 +114,12 @@
 
         <div class="showcase-card">
           <div class="showcase-img-wrap">
-            <img src="img/1_dashboard.png" alt="FitMentor AI Workout Plan Dashboard" class="zoomable" />
+            <img src="img/Updated_Dashboard.png" alt="FitMentor AI Workout Plan Dashboard" class="zoomable" />
           </div>
           <div class="showcase-info">
             <span class="step-num">STEP 02</span>
             <h3>Custom Workout Plan Setup</h3>
-            <p>Choose your exercise, target sets, and reps per set in the sidebar, then click <strong>Start Workout</strong>.</p>
+            <p>Choose your coach language (<strong>English</strong> or <strong>Hindi</strong>), exercise, target sets, and reps per set, then click <strong>Start Workout</strong>.</p>
           </div>
         </div>
 
@@ -140,21 +143,21 @@
       <div class="telemetry-grid">
         <div class="telemetry-text">
           <div class="badge">Live Sidebar Telemetry</div>
-          <h2>Every Rep, Set & Joint Angle Measured in Real Time</h2>
+          <h2>Every Rep, Set &amp; Joint Angle Measured in Real Time</h2>
           <p>
             While you train in front of your webcam, FitMentor AI continuously updates your sidebar with live rep counts, set completion progress, and exercise-specific biomechanical angles.
           </p>
           <ul class="check-list">
-            <li>Automatic rep & set progression without touching your keyboard</li>
+            <li>Automatic rep &amp; set progression without touching your keyboard</li>
             <li>Live knee, elbow, back, and torso angle feedback</li>
-            <li>Instant spoken corrections when posture drifts</li>
+            <li>Instant spoken corrections in English or Hindi when posture drifts</li>
           </ul>
         </div>
 
         <div class="telemetry-shots">
           <div class="shot-frame">
             <img src="img/telemetry.png" alt="Real-Time Rep, Set and Biomechanical Angle Telemetry" class="zoomable" />
-            <span>Live Rep, Set & Biomechanical Angle Telemetry (Click to Zoom)</span>
+            <span>Live Rep, Set &amp; Biomechanical Angle Telemetry (Click to Zoom)</span>
           </div>
         </div>
       </div>
@@ -165,7 +168,7 @@
   <section id="features" class="section section-alt">
     <div class="container">
       <div class="section-header">
-        <h2>Built for Precision & Real-Time Guidance</h2>
+        <h2>Built for Precision &amp; Real-Time Guidance</h2>
         <p>Everything you need to perfect your form and log every set automatically.</p>
       </div>
 
@@ -182,13 +185,28 @@
         </div>
         <div class="card">
           <div class="card-icon">🔢</div>
-          <h3>Automatic Rep & Set Counter</h3>
+          <h3>Automatic Rep &amp; Set Counter</h3>
           <p>Set your target sets and reps per set—FitMentor AI counts valid reps and transitions sets automatically.</p>
         </div>
         <div class="card">
           <div class="card-icon">📊</div>
           <h3>Persistent Workout History</h3>
           <p>Every completed session is saved under your username with total reps, sets, and active workout duration.</p>
+        </div>
+        <div class="card card-bilingual">
+          <div class="card-icon">🌐</div>
+          <h3>English &amp; Hindi Coach Language</h3>
+          <p>Choose <strong>English</strong> or <strong>Hindi</strong> before starting your workout so live form cues, set milestones, and session wrap-ups stay consistent in your preferred language.</p>
+          <div class="lang-samples">
+            <div class="lang-sample">
+              <span class="lang-pill">EN</span>
+              <span>"Great job finishing the set! Keep that intensity."</span>
+            </div>
+            <div class="lang-sample">
+              <span class="lang-pill">HI</span>
+              <span>"शानदार काम! सेट पूरा हुआ, अगली लय बनाए रखें।"</span>
+            </div>
+          </div>
         </div>
       </div>
     </div>
@@ -198,7 +216,7 @@
   <section id="exercises" class="section">
     <div class="container">
       <div class="section-header">
-        <h2>Supported Exercises & Form Checks</h2>
+        <h2>Supported Exercises &amp; Form Checks</h2>
         <p>Tap any movement below to inspect its live metrics and voice coaching focus.</p>
       </div>
 
@@ -218,7 +236,7 @@
 
         <button type="button" class="exercise-item" data-exercise="pushups">
           <div class="exercise-head">
-            <span class="exercise-tag">CHEST & CORE</span>
+            <span class="exercise-tag">CHEST &amp; CORE</span>
             <span class="exercise-chevron" aria-hidden="true">⌄</span>
           </div>
           <h4>Push-ups</h4>
@@ -300,7 +318,7 @@
     <div class="container">
       <div class="section-header">
         <h2>Frequently Asked Questions</h2>
-        <p>Quick answers on camera setup, privacy, and browser compatibility.</p>
+        <p>Quick answers on camera setup, language support, privacy, and browser compatibility.</p>
       </div>
 
       <div class="faq-list">
@@ -310,6 +328,13 @@
             <span class="faq-arrow" aria-hidden="true">⌄</span>
           </summary>
           <p>No. FitMentor AI works directly through your laptop, desktop, or mobile camera in the browser to track body landmarks and joint angles in real time.</p>
+        </details>
+        <details class="faq-item">
+          <summary>
+            <span>Can I get AI voice coaching and messages in Hindi as well as English?</span>
+            <span class="faq-arrow" aria-hidden="true">⌄</span>
+          </summary>
+          <p>Yes. Select <strong>English</strong> or <strong>Hindi</strong> under <strong>Coach Language</strong> in the sidebar before starting your workout, and your coach text and voice feedback will stay in that selected language across workout start, form cues, completed sets, and session wrap-up.</p>
         </details>
         <details class="faq-item">
           <summary>
@@ -341,7 +366,7 @@
     <div class="container">
       <div class="cta-box">
         <h2>Ready to Upgrade Your Next Workout?</h2>
-        <p>Open FitMentor AI directly in your browser—works on desktop and mobile cameras.</p>
+        <p>Open FitMentor AI directly in your browser with English &amp; Hindi voice coaching—works on desktop and mobile cameras.</p>
         <a href="https://fitmentor-ai-coach.streamlit.app" target="_blank" rel="noopener" class="btn btn-primary">
           Launch FitMentor AI →
         </a>

@@ -189,6 +189,14 @@ body {
   align-items: center;
 }
 
+.hero-badges {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+  align-items: center;
+  margin-bottom: 18px;
+}
+
 .badge {
   display: inline-block;
   padding: 6px 14px;
@@ -198,8 +206,17 @@ body {
   color: var(--accent-cyan);
   font-size: 0.82rem;
   font-weight: 600;
-  margin-bottom: 18px;
   max-width: 100%;
+}
+
+.hero-badges .badge {
+  margin-bottom: 0;
+}
+
+.badge-lang {
+  background: rgba(37, 99, 235, 0.16);
+  border-color: rgba(96, 165, 250, 0.36);
+  color: #BAE6FD;
 }
 
 .hero h1 {
@@ -216,6 +233,11 @@ body {
   margin-bottom: 30px;
   max-width: 520px;
   overflow-wrap: break-word;
+}
+
+.hero-subtitle strong {
+  color: var(--text-primary);
+  font-weight: 600;
 }
 
 .hero-actions {
@@ -463,6 +485,47 @@ body {
 .card:hover {
   transform: translateY(-3px);
   border-color: rgba(56, 189, 248, 0.35);
+}
+
+.card-bilingual {
+  grid-column: 1 / -1;
+  border-color: rgba(56, 189, 248, 0.28);
+  background: linear-gradient(180deg, rgba(15, 23, 42, 0.96) 0%, rgba(17, 24, 39, 0.92) 100%);
+}
+
+.card-bilingual p strong {
+  color: var(--text-primary);
+}
+
+.lang-samples {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 12px;
+  margin-top: 16px;
+}
+
+.lang-sample {
+  display: flex;
+  align-items: flex-start;
+  gap: 10px;
+  padding: 12px 14px;
+  border-radius: 10px;
+  background: rgba(9, 13, 22, 0.72);
+  border: 1px solid var(--border-subtle);
+  color: var(--text-primary);
+  font-size: 0.9rem;
+  line-height: 1.45;
+}
+
+.lang-pill {
+  flex-shrink: 0;
+  padding: 2px 8px;
+  border-radius: 999px;
+  background: rgba(56, 189, 248, 0.16);
+  color: var(--accent-cyan);
+  font-size: 0.75rem;
+  font-weight: 700;
+  letter-spacing: 0.04em;
 }
 
 .card-icon {
@@ -758,9 +821,14 @@ body {
 /* RESPONSIVE */
 @media (max-width: 920px) {
   .hero-grid,
-  .telemetry-grid {
+  .telemetry-grid,
+  .lang-samples {
     grid-template-columns: minmax(0, 1fr);
     gap: 32px;
+  }
+
+  .lang-samples {
+    gap: 10px;
   }
 
   .hero {
